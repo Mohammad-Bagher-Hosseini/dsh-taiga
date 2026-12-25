@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Taiga",
+    "description": "Connects agents to a Taiga instance (default https://api.taiga.io) via REST API v1. Configure the server URL and sign in with username/password or an auth token directly below (or in Settings → Taiga). Provides tools to check status, browse projects and sprints, search/read/create/update user stories, tasks, issues, and epics, post comments, and call relative /api/v1/ endpoints. Auth tokens are stored in DSH credentials (record dsh-taiga/default), never in configuration files. Sign in here rather than in chat: chat messages and tool arguments are kept in the session log."
+  }
+}
